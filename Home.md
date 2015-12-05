@@ -1,1 +1,1 @@
-Welcome to the calendar_heatmap wiki!
+**calendar_heatmap** is a flexible charting solution for creating calendar heatmaps a la <a href="https://help.github.com/articles/viewing-contributions-on-your-profile-page/#contributions-calendar" target="_blank">GitHub contribution calendars</a>.
