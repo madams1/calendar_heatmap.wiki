@@ -5,8 +5,8 @@ Detailing the available/default options used in calendar_heatmap.create :
 | option |      type      |  description | default |
 |----------:|:-------------:|:------|:----------:|
 | `data` |  *json* | dataset you want to make a calendar heatmap with | `N/A`
-| `day` | *string* | property names in your `data` for strings that can be parsed into dates | `N/A`
-| `fill` | *string* | property names in your `data` that should determine the colors of the tiles | `N/A`
+| `date_var` | *string* | property names in your `data` for strings that can be parsed into dates | `N/A`
+| `fill_var` | *string* | property names in your `data` that should determine the colors of the tiles | `N/A`
 | `target` | *string* | DOM location to place the calendar heatmap | `"body"`
 
 
@@ -14,7 +14,7 @@ Detailing the available/default options used in calendar_heatmap.create :
 
 | option |      type      |  description | default |
 |----------:|:-------------:|:------|:----------:|
-| `date_format` | *string* | the format of your `day` strings (as used in <a href="https://github.com/mbostock/d3/wiki/Time-Formatting" target="_blank">d3.time.format</a>) | `"%Y-%m-%d"`
+| `date_format` | *string* | the format of your `date_var` strings (as used in <a href="https://github.com/mbostock/d3/wiki/Time-Formatting" target="_blank">d3.time.format</a>) | `"%Y-%m-%d"`
 | `missing_as_zero` | *boolean* | whether or not to count missing days as 0's or nulls | `false`
 | `sunday_start` | *boolean* | whether or not to start weeks on a Sunday or Monday (default) | `false`
 | `weekdays_only` | *boolean* | whether or not to only include weekdays | `false`
@@ -43,7 +43,7 @@ Detailing the available/default options used in calendar_heatmap.create :
 | `show_tooltip` |  *boolean* | whether or not to show tooltips on tile mouseovers | `true`
 | `tooltip_width` |  *number* | width of the tooltip in pixels | `170`
 | `show_legend` |  *boolean* | whether or not to show the legend | `true`
-| `legend_title` |  *string* | title used for the legend | the string used for `fill`
+| `legend_title` |  *string* | title used for the legend | the string used for `fill_var`
 
 
 ### *Miscellaneous*
