@@ -4,9 +4,9 @@ Detailing the available/default options used in calendar_heatmap.create :
 
 | option |      type      |  description | default |
 |----------:|:-------------:|:------|:----------:|
-| `data` |  *json* | dataset you want to make a calendar heatmap with | `N/A`
-| `date_var` | *string* | property names in your `data` for strings that can be parsed into dates | `N/A`
-| `fill_var` | *string* | property names in your `data` that should determine the colors of the tiles | `N/A`
+| `data` |  *json* | dataset you want to make a calendar heatmap with | N/A
+| `date_var` | *string* | property names in your `data` for strings that can be parsed into dates | N/A
+| `fill_var` | *string* | property names in your `data` that should determine the colors of the tiles | N/A
 | `target` | *string* | DOM location to place the calendar heatmap | `"body"`
 
 
