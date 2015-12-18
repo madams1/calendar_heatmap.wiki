@@ -29,7 +29,8 @@ Detailing the available/default options used in calendar_heatmap.create :
 |----------:|:-------------:|:------|:----------:|
 | `tile_width` |  *number* | width of individual tiles in pixels | `15`
 | `tile_height` |  *number* | height of individual tiles in pixels | `14`
-| `color_scheme` |  *array* | an array of 5 colors used to generate the linear gradient for the fill color of tiles (see calendar_heatmap.brewer for more details)| `calendar_heatmap.brewer.YlOrBr`
+| `color_scheme` | *brewer object* or *array* | one of the palette objects available in `calendar_heatmap.brewer` or an array of color strings used to generate the color scale and fill color of tiles | `calendar_heatmap.brewer.YlOrBr`
+| `num_colors` |  *number* | number of colors to use in the color scale (interpolated if `discrete_scale` is `false`) | `color_scheme.length` if `color_scheme` is an array, otherwise the maximum number of colors available in the specified brewer palette
 | `missing_color` |  *string* | fill color of tiles for days with missing data | `"#ddd"`
 | `stroke_color` |  *string* | stroke color of tiles | `"#fff"`
 | `discrete_scale` |  *boolean* | whether to use a discrete (<a href="https://github.com/mbostock/d3/wiki/Quantitative-Scales#quantize-scales" target="_blank">quantize</a>) or linear (default) color scale | `false`
