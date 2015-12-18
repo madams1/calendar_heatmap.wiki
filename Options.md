@@ -20,6 +20,7 @@ Detailing the available/default options used in calendar_heatmap.create :
 | `weekdays_only` | *boolean* | whether or not to only include weekdays | `false`
 | `numeric_format` | *string* | how to format numbers when displaying (as used in <a href="https://github.com/mbostock/d3/wiki/Formatting#d3_format" target="_blank">d3.format</a>) | `","`
 | `round` | *number* | number of places to round decimals to | `1`
+| `fill_extent` | *array* | a custom array of 2 values used for the color scale, representing the minimum and maximum extremes for the scale (useful for scaling across multiple heatmaps) | `null`
 
 
 ### *Tiles*
@@ -31,6 +32,7 @@ Detailing the available/default options used in calendar_heatmap.create :
 | `color_scheme` |  *array* | an array of 5 colors used to generate the linear gradient for the fill color of tiles (see calendar_heatmap.brewer for more details)| `calendar_heatmap.brewer.YlOrBr`
 | `missing_color` |  *string* | fill color of tiles for days with missing data | `"#ddd"`
 | `stroke_color` |  *string* | stroke color of tiles | `"#fff"`
+| `discrete_scale` |  *boolean* | whether to use a discrete (<a href="https://github.com/mbostock/d3/wiki/Quantitative-Scales#quantize-scales" target="_blank">quantize</a>) or linear (default) color scale | `false`
 
 
 ### *Labels/Legend*
@@ -40,8 +42,10 @@ Detailing the available/default options used in calendar_heatmap.create :
 | `title` |  *string* | title used for the calendar heatmap | `""`
 | `title_size` |  *number* | font size of the title | `18`
 | `unselected_color` |  *string* | on tile mouseover, color of text (days of week and month) that is not mousedover | `"#999"`
+| `abbr_weekdays` |  *boolean* | whether or not to abbreviate weekdays | `false`
 | `show_tooltip` |  *boolean* | whether or not to show tooltips on tile mouseovers | `true`
 | `tooltip_width` |  *number* | width of the tooltip in pixels | `170`
+| `simple_tooltip` |  *boolean* | whether to use simple or "smart" (default) tooltips | `false`
 | `show_legend` |  *boolean* | whether or not to show the legend | `true`
 | `legend_title` |  *string* | title used for the legend | the string used for `fill_var`
 
@@ -51,3 +55,8 @@ Detailing the available/default options used in calendar_heatmap.create :
 | option |      type      |  description | default |
 |----------:|:-------------:|:------|:----------:|
 | `accent_color` |  *string* | color used for stroke of mousedover tile and all default text | `"#333"`
+| `show_toggle` |  *boolean* | whether or not to show the layout toggle button | `true`
+| `margin_top` |  *numeric* | margin above the tile area | `50`
+| `margin_bottom` |  *numeric* | margin below the tile area | `10`
+| `margin_left` |  *numeric* | margin to the left of the tile area | `40` with abbreviated weekdays, `80` without
+| `margin_right` |  *numeric* | margin to the right of the tile area | `10`
