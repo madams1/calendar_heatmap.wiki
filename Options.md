@@ -34,7 +34,7 @@ Detailing the available/default options used in calendar_heatmap.create :
 | `missing_color` |  *string* | fill color of tiles for days with missing data | `"#ddd"`
 | `stroke_color` |  *string* | stroke color of tiles | `"#fff"`
 | `discrete_scale` |  *boolean* | whether to use a discrete (<a href="https://github.com/mbostock/d3/wiki/Quantitative-Scales#quantize-scales" target="_blank">quantize</a>) or linear (default) color scale | `false`
-
+| `on_click` |  *function* | an optional callback triggered for the tile that is clicked | `null`
 
 ### *Labels/Legend*
 
